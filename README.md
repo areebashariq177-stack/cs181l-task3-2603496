@@ -31,6 +31,8 @@ HTML and JavaScript
 \## Course
 
 CS 181L - Application of ICT
+## Remote Update
+This project was updated directly on GitHub.
 
 
 
